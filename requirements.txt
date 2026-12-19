@@ -1,0 +1,22 @@
+# PyTorch (CUDA 12.1 버전은 별도 설치 권장)
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+torch>=2.0.0
+torchvision>=0.15.0
+
+# 데이터 처리
+numpy>=1.24.0
+pandas>=1.5.0
+scikit-learn>=1.2.0
+xgboost
+optuna
+
+# 시각화
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# 유틸리티
+tqdm>=4.65.0
+joblib>=1.2.0
+
+# pcap 분석
+scapy>=2.5.0
